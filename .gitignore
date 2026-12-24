@@ -1,0 +1,30 @@
+# Install dependencies inside each application when needed.
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
+**/.env
+**/.env.*
+!**/.env.example
+**/*.local
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets and credentials
+**/.env.production
+**/.env.development.local
+
+# Build and test output
+**/coverage/
+**/.next/
+**/build/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+Thumbs.db
